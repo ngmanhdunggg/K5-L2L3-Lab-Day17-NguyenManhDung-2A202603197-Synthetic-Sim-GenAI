@@ -15,7 +15,7 @@ Bạn nhận một lô ảnh sinh bằng CARLA theo kịch bản "người băng
 
 - [Review 30 ảnh CARLA](report/carla_review.md), kèm [đối chiếu nhãn](report/carla_label_audit.csv).
 - [Báo cáo ảnh AI và prompt](report/ai_images.md): 20 ảnh, mỗi nhóm G1–G5 có 4 ảnh.
-- [Tổng quan 20 ảnh](report/ai_contact_sheet.jpg), [147 box trong XML](ai_images/boxes.xml), [ảnh xem nhãn](report/ai_label_preview/).
+- [AI images](ai_images/) | [147 box (XML)](ai_images/boxes.xml).
 - [Kết quả kiểm tra cục bộ](report/validation.json): kiểm tra số lượng, ảnh trùng, tên ảnh, XML và liên kết báo cáo. Không thay thế chấm bài hay đánh giá an toàn mô hình.
 
 Công cụ AI hỗ trợ sinh ảnh, dự thảo báo cáo và rà nhãn; chi tiết ghi trong báo cáo. Sinh viên cần đọc lại trước khi nộp.
