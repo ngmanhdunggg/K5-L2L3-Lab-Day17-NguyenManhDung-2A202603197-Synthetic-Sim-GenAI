@@ -1,6 +1,6 @@
-# Ảnh sinh bằng AI — bản V3
+# Ảnh sinh bằng AI
 
-OpenAI ImageGen | V3 | 20 PNG | 1672 x 941 px | G1–G5: 4 PNG/nhóm.
+OpenAI ImageGen | 20 PNG | 1672 x 941 px | G1–G5: 4 PNG/nhóm.
 
 [Kịch bản và prompt](generation_prompts.json) (prompt gốc khi có bản ghi; kịch bản tham chiếu cho các mục còn lại).
 
@@ -8,7 +8,7 @@ G1: bus ở lề trái, đầu xe hướng về camera, học sinh xuất hiện
 
 - So với ảnh CARLA, ảnh AI hơn gì và kém gì: ảnh AI đa dạng bối cảnh Việt Nam, nhà ống, biển hiệu, xe máy, quần áo, mưa và ánh sáng hơn lô bus/người lặp lại. Tuy nhiên ảnh AI không có trạng thái vật lý, quỹ đạo, depth hay mask chuẩn từ bộ mô phỏng; không đảm bảo vật thể nhất quán qua thời gian và phải gán nhãn riêng. CARLA kiểm soát được tham số/seed và xuất instance mask, visibility; chất lượng lô đang review còn hạn chế ở vị trí xe và độ đa dạng tương tác.
 
-YOLO11s: 174 box sơ bộ. Sau rà bằng mắt, Codex loại 27 box và đổi lớp một van từ bus sang car. [XML V3](../ai_images/boxes.xml) có 147 box (73 person, 58 car, 16 bus). Box nền xa có thể còn cần rà thêm.
+YOLO11s: 174 box sơ bộ. Sau rà bằng mắt, Codex loại 27 box và đổi lớp một van từ bus sang car. [boxes.xml](../ai_images/boxes.xml) có 147 box (73 person, 58 car, 16 bus). Box nền xa có thể còn cần rà thêm.
 
 | PNG | Box | Ghi chú |
 |---|---:|---|
