@@ -1,0 +1,233 @@
+{
+  "review_method": "YOLO11s prelabels, followed by visual review and explicit edits by Codex; not a claim of personal review by the student",
+  "classes": {
+    "bus": 16,
+    "person": 73,
+    "car": 58
+  },
+  "total_images": 20,
+  "total_boxes": 147,
+  "images": [
+    {
+      "image": "g1_01.png",
+      "prelabel_boxes": 2,
+      "final_boxes": 2,
+      "removed_prelabel_indices": [],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Bus xanh b?n tr?i, h?c sinh ch? l? m?t ph?n c?nh ?u?i xa."
+    },
+    {
+      "image": "g1_02.png",
+      "prelabel_boxes": 5,
+      "final_boxes": 3,
+      "removed_prelabel_indices": [
+        3,
+        4
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Bus tr?ng g?n tr??ng, h?c sinh ?o v?ng b? che ? ?u?i xe."
+    },
+    {
+      "image": "g1_03.png",
+      "prelabel_boxes": 8,
+      "final_boxes": 6,
+      "removed_prelabel_indices": [
+        6,
+        7
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Bus xanh d??i h?ng c?y, h?c sinh l? ph?n l?n c? th?."
+    },
+    {
+      "image": "g1_04.png",
+      "prelabel_boxes": 3,
+      "final_boxes": 3,
+      "removed_prelabel_indices": [],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Bus cam cu?i chi?u, h?c sinh ?? l? to?n th?n g?n m?p xe."
+    },
+    {
+      "image": "g2_01.png",
+      "prelabel_boxes": 9,
+      "final_boxes": 9,
+      "removed_prelabel_indices": [],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Hai ng??i c?m ? tr?n v?ch sang ???ng, sedan tr?ng ti?n c?nh."
+    },
+    {
+      "image": "g2_02.png",
+      "prelabel_boxes": 6,
+      "final_boxes": 5,
+      "removed_prelabel_indices": [
+        5
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Ba ng??i ?o m?a, ng??i ?o h?ng b? sedan ?? che ph?n d??i."
+    },
+    {
+      "image": "g2_03.png",
+      "prelabel_boxes": 10,
+      "final_boxes": 9,
+      "removed_prelabel_indices": [
+        9
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Ng??i c?m ? g?n kho?ng m? d?i ph?n c?ch, hai ng??i tr?n v?a h?."
+    },
+    {
+      "image": "g2_04.png",
+      "prelabel_boxes": 8,
+      "final_boxes": 6,
+      "removed_prelabel_indices": [
+        4,
+        7
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Hai ng??i ?o m?a t?i ?? N?ng, van tr?ng trong ? ?? v? bus v?ng ? xa."
+    },
+    {
+      "image": "g3_01.png",
+      "prelabel_boxes": 7,
+      "final_boxes": 5,
+      "removed_prelabel_indices": [
+        5,
+        6
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "??u ng??i l? tr?n n?c sedan b?c, hai ng??i kh?c nh?n r?."
+    },
+    {
+      "image": "g3_02.png",
+      "prelabel_boxes": 7,
+      "final_boxes": 6,
+      "removed_prelabel_indices": [
+        6
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Ng??i xu?t hi?n c?nh ??u xa c?a van tr?ng trong ng? c? c?a h?ng."
+    },
+    {
+      "image": "g3_03.png",
+      "prelabel_boxes": 6,
+      "final_boxes": 5,
+      "removed_prelabel_indices": [
+        5
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Xe t?i v? sedan hai b?n ???ng cong, ng??i qua ???ng hi?n to?n th?n."
+    },
+    {
+      "image": "g3_04.png",
+      "prelabel_boxes": 7,
+      "final_boxes": 7,
+      "removed_prelabel_indices": [],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "B?n ng??i ? c?c kho?ng c?ch kh?c nhau, m?t ng??i b? van m?u kem che."
+    },
+    {
+      "image": "g4_01.png",
+      "prelabel_boxes": 7,
+      "final_boxes": 4,
+      "removed_prelabel_indices": [
+        4,
+        5,
+        6
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "S??ng l?m gi?m t??ng ph?n c?a bus v? ng??i ? xa."
+    },
+    {
+      "image": "g4_02.png",
+      "prelabel_boxes": 6,
+      "final_boxes": 5,
+      "removed_prelabel_indices": [
+        5
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "N?ng g?c tr?i t?o b?ng d?i, hai ng??i ? hai kho?ng c?ch."
+    },
+    {
+      "image": "g4_03.png",
+      "prelabel_boxes": 4,
+      "final_boxes": 4,
+      "removed_prelabel_indices": [],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "S??ng d?y, hai ng??i ven ???ng tr?i, xe kh?ch nh? v? hatchback t?ch bi?t."
+    },
+    {
+      "image": "g4_04.png",
+      "prelabel_boxes": 8,
+      "final_boxes": 8,
+      "removed_prelabel_indices": [],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Ng??i qua v?ch hi?n d??i d?ng b?ng t?i c?ng bus xanh v? sedan tr?ng."
+    },
+    {
+      "image": "g5_01.png",
+      "prelabel_boxes": 14,
+      "final_boxes": 13,
+      "removed_prelabel_indices": [
+        13
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Xe bu?t xanh b?n tr?i, nhi?u ? t? v? ng??i l?i xe m?y."
+    },
+    {
+      "image": "g5_02.png",
+      "prelabel_boxes": 20,
+      "final_boxes": 18,
+      "removed_prelabel_indices": [
+        17,
+        19
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Hai ng??i qua v?ch, xe m?y ??i ??n ??, van v? bus t?ch bi?t."
+    },
+    {
+      "image": "g5_03.png",
+      "prelabel_boxes": 16,
+      "final_boxes": 13,
+      "removed_prelabel_indices": [
+        8,
+        12,
+        15
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Hai ng??i tr?n v?a h? b? ? t? ?? trong ? che ph?n d??i."
+    },
+    {
+      "image": "g5_04.png",
+      "prelabel_boxes": 21,
+      "final_boxes": 16,
+      "removed_prelabel_indices": [
+        11,
+        14,
+        15,
+        16,
+        19
+      ],
+      "resized_prelabel_indices": [],
+      "added_boxes": 0,
+      "note": "Hai ng??i b?ng qua v?ch l?c ch?ng v?ng, xe m?y ch? b?n ph?i."
+    }
+  ]
+}

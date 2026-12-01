@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "scope": "local structure, image integrity, XML and report references; not instructor grading or autonomous-driving safety validation",
+  "carla_reviews": 30,
+  "ai_images": 20,
+  "groups": {
+    "g1": 4,
+    "g2": 4,
+    "g3": 4,
+    "g4": 4,
+    "g5": 4
+  },
+  "boxes": 147,
+  "classes": {
+    "bus": 16,
+    "person": 73,
+    "car": 58
+  },
+  "occluded_boxes": 10,
+  "python": "3.11.9"
+}
