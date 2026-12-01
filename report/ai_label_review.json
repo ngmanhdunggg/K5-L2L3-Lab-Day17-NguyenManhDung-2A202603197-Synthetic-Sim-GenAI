@@ -15,7 +15,7 @@
       "removed_prelabel_indices": [],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Bus xanh b?n tr?i, h?c sinh ch? l? m?t ph?n c?nh ?u?i xa."
+      "note": "Xe buýt xanh bên trái, học sinh chỉ lộ một phần cạnh đuôi xa."
     },
     {
       "image": "g1_02.png",
@@ -27,7 +27,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Bus tr?ng g?n tr??ng, h?c sinh ?o v?ng b? che ? ?u?i xe."
+      "note": "Xe buýt trắng gần trường, học sinh áo vàng bị che ở đuôi xe."
     },
     {
       "image": "g1_03.png",
@@ -39,7 +39,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Bus xanh d??i h?ng c?y, h?c sinh l? ph?n l?n c? th?."
+      "note": "Xe buýt xanh dưới hàng cây, học sinh lộ phần lớn cơ thể."
     },
     {
       "image": "g1_04.png",
@@ -48,7 +48,7 @@
       "removed_prelabel_indices": [],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Bus cam cu?i chi?u, h?c sinh ?? l? to?n th?n g?n m?p xe."
+      "note": "Xe buýt cam cuối chiều, học sinh đã lộ toàn thân gần mép xe."
     },
     {
       "image": "g2_01.png",
@@ -57,7 +57,7 @@
       "removed_prelabel_indices": [],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Hai ng??i c?m ? tr?n v?ch sang ???ng, sedan tr?ng ti?n c?nh."
+      "note": "Hai người cầm ô trên vạch sang đường, sedan trắng ở tiền cảnh."
     },
     {
       "image": "g2_02.png",
@@ -68,7 +68,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Ba ng??i ?o m?a, ng??i ?o h?ng b? sedan ?? che ph?n d??i."
+      "note": "Ba người mặc áo mưa, người áo hồng bị sedan đỏ che phần dưới."
     },
     {
       "image": "g2_03.png",
@@ -79,7 +79,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Ng??i c?m ? g?n kho?ng m? d?i ph?n c?ch, hai ng??i tr?n v?a h?."
+      "note": "Người cầm ô gần khoảng mở của dải phân cách, hai người trên vỉa hè."
     },
     {
       "image": "g2_04.png",
@@ -91,7 +91,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Hai ng??i ?o m?a t?i ?? N?ng, van tr?ng trong ? ?? v? bus v?ng ? xa."
+      "note": "Hai người mặc áo mưa tại Đà Nẵng, van trắng trong ô đỗ và xe buýt vàng ở xa."
     },
     {
       "image": "g3_01.png",
@@ -103,7 +103,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "??u ng??i l? tr?n n?c sedan b?c, hai ng??i kh?c nh?n r?."
+      "note": "Đầu người ló trên nóc sedan bạc, hai người khác nhìn rõ."
     },
     {
       "image": "g3_02.png",
@@ -114,7 +114,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Ng??i xu?t hi?n c?nh ??u xa c?a van tr?ng trong ng? c? c?a h?ng."
+      "note": "Người xuất hiện cạnh đầu xa của van trắng trong ngõ có cửa hàng."
     },
     {
       "image": "g3_03.png",
@@ -125,7 +125,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Xe t?i v? sedan hai b?n ???ng cong, ng??i qua ???ng hi?n to?n th?n."
+      "note": "Xe tải và sedan ở hai bên đường cong, người qua đường hiện toàn thân."
     },
     {
       "image": "g3_04.png",
@@ -134,7 +134,7 @@
       "removed_prelabel_indices": [],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "B?n ng??i ? c?c kho?ng c?ch kh?c nhau, m?t ng??i b? van m?u kem che."
+      "note": "Bốn người ở các khoảng cách khác nhau, một người bị van màu kem che."
     },
     {
       "image": "g4_01.png",
@@ -147,7 +147,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "S??ng l?m gi?m t??ng ph?n c?a bus v? ng??i ? xa."
+      "note": "Sương làm giảm tương phản của xe buýt và người ở xa."
     },
     {
       "image": "g4_02.png",
@@ -158,7 +158,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "N?ng g?c tr?i t?o b?ng d?i, hai ng??i ? hai kho?ng c?ch."
+      "note": "Nắng từ góc trái tạo bóng dài, hai người ở hai khoảng cách."
     },
     {
       "image": "g4_03.png",
@@ -167,7 +167,7 @@
       "removed_prelabel_indices": [],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "S??ng d?y, hai ng??i ven ???ng tr?i, xe kh?ch nh? v? hatchback t?ch bi?t."
+      "note": "Sương dày, hai người ven đường bên trái, xe khách nhỏ và hatchback tách biệt."
     },
     {
       "image": "g4_04.png",
@@ -176,7 +176,7 @@
       "removed_prelabel_indices": [],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Ng??i qua v?ch hi?n d??i d?ng b?ng t?i c?ng bus xanh v? sedan tr?ng."
+      "note": "Người qua vạch hiện dưới dạng bóng tối, cạnh xe buýt xanh và sedan trắng."
     },
     {
       "image": "g5_01.png",
@@ -187,7 +187,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Xe bu?t xanh b?n tr?i, nhi?u ? t? v? ng??i l?i xe m?y."
+      "note": "Xe buýt xanh bên trái, nhiều ô tô và người lái xe máy."
     },
     {
       "image": "g5_02.png",
@@ -199,7 +199,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Hai ng??i qua v?ch, xe m?y ??i ??n ??, van v? bus t?ch bi?t."
+      "note": "Hai người qua vạch, xe máy đợi đèn đỏ, van và xe buýt tách biệt."
     },
     {
       "image": "g5_03.png",
@@ -212,7 +212,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Hai ng??i tr?n v?a h? b? ? t? ?? trong ? che ph?n d??i."
+      "note": "Ô tô trong ô đỗ che phần dưới của hai người trên vỉa hè."
     },
     {
       "image": "g5_04.png",
@@ -227,7 +227,7 @@
       ],
       "resized_prelabel_indices": [],
       "added_boxes": 0,
-      "note": "Hai ng??i b?ng qua v?ch l?c ch?ng v?ng, xe m?y ch? b?n ph?i."
+      "note": "Hai người băng qua vạch lúc chạng vạng, xe máy chờ bên phải."
     }
   ]
 }

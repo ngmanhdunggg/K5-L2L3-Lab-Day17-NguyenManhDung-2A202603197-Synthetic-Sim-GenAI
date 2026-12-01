@@ -14,25 +14,25 @@ YOLO11s: 174 box sơ bộ. Sau rà bằng mắt, Codex loại 27 box và đổi 
 
 | PNG | Box | Ghi chú | Overlay |
 |---|---:|---|---|
-| [g1_01.png](../ai_images/g1_01.png) | 2 | Bus xanh b?n tr?i, h?c sinh ch? l? m?t ph?n c?nh ?u?i xa. | [Overlay](ai_label_preview/g1_01.jpg) |
-| [g1_02.png](../ai_images/g1_02.png) | 3 | Bus tr?ng g?n tr??ng, h?c sinh ?o v?ng b? che ? ?u?i xe. | [Overlay](ai_label_preview/g1_02.jpg) |
-| [g1_03.png](../ai_images/g1_03.png) | 6 | Bus xanh d??i h?ng c?y, h?c sinh l? ph?n l?n c? th?. | [Overlay](ai_label_preview/g1_03.jpg) |
-| [g1_04.png](../ai_images/g1_04.png) | 3 | Bus cam cu?i chi?u, h?c sinh ?? l? to?n th?n g?n m?p xe. | [Overlay](ai_label_preview/g1_04.jpg) |
-| [g2_01.png](../ai_images/g2_01.png) | 9 | Hai ng??i c?m ? tr?n v?ch sang ???ng, sedan tr?ng ti?n c?nh. | [Overlay](ai_label_preview/g2_01.jpg) |
-| [g2_02.png](../ai_images/g2_02.png) | 5 | Ba ng??i ?o m?a, ng??i ?o h?ng b? sedan ?? che ph?n d??i. | [Overlay](ai_label_preview/g2_02.jpg) |
-| [g2_03.png](../ai_images/g2_03.png) | 9 | Ng??i c?m ? g?n kho?ng m? d?i ph?n c?ch, hai ng??i tr?n v?a h?. | [Overlay](ai_label_preview/g2_03.jpg) |
-| [g2_04.png](../ai_images/g2_04.png) | 6 | Hai ng??i ?o m?a t?i ?? N?ng, van tr?ng trong ? ?? v? bus v?ng ? xa. | [Overlay](ai_label_preview/g2_04.jpg) |
-| [g3_01.png](../ai_images/g3_01.png) | 5 | ??u ng??i l? tr?n n?c sedan b?c, hai ng??i kh?c nh?n r?. | [Overlay](ai_label_preview/g3_01.jpg) |
-| [g3_02.png](../ai_images/g3_02.png) | 6 | Ng??i xu?t hi?n c?nh ??u xa c?a van tr?ng trong ng? c? c?a h?ng. | [Overlay](ai_label_preview/g3_02.jpg) |
-| [g3_03.png](../ai_images/g3_03.png) | 5 | Xe t?i v? sedan hai b?n ???ng cong, ng??i qua ???ng hi?n to?n th?n. | [Overlay](ai_label_preview/g3_03.jpg) |
-| [g3_04.png](../ai_images/g3_04.png) | 7 | B?n ng??i ? c?c kho?ng c?ch kh?c nhau, m?t ng??i b? van m?u kem che. | [Overlay](ai_label_preview/g3_04.jpg) |
-| [g4_01.png](../ai_images/g4_01.png) | 4 | S??ng l?m gi?m t??ng ph?n c?a bus v? ng??i ? xa. | [Overlay](ai_label_preview/g4_01.jpg) |
-| [g4_02.png](../ai_images/g4_02.png) | 5 | N?ng g?c tr?i t?o b?ng d?i, hai ng??i ? hai kho?ng c?ch. | [Overlay](ai_label_preview/g4_02.jpg) |
-| [g4_03.png](../ai_images/g4_03.png) | 4 | S??ng d?y, hai ng??i ven ???ng tr?i, xe kh?ch nh? v? hatchback t?ch bi?t. | [Overlay](ai_label_preview/g4_03.jpg) |
-| [g4_04.png](../ai_images/g4_04.png) | 8 | Ng??i qua v?ch hi?n d??i d?ng b?ng t?i c?ng bus xanh v? sedan tr?ng. | [Overlay](ai_label_preview/g4_04.jpg) |
-| [g5_01.png](../ai_images/g5_01.png) | 13 | Xe bu?t xanh b?n tr?i, nhi?u ? t? v? ng??i l?i xe m?y. | [Overlay](ai_label_preview/g5_01.jpg) |
-| [g5_02.png](../ai_images/g5_02.png) | 18 | Hai ng??i qua v?ch, xe m?y ??i ??n ??, van v? bus t?ch bi?t. | [Overlay](ai_label_preview/g5_02.jpg) |
-| [g5_03.png](../ai_images/g5_03.png) | 13 | Hai ng??i tr?n v?a h? b? ? t? ?? trong ? che ph?n d??i. | [Overlay](ai_label_preview/g5_03.jpg) |
-| [g5_04.png](../ai_images/g5_04.png) | 16 | Hai ng??i b?ng qua v?ch l?c ch?ng v?ng, xe m?y ch? b?n ph?i. | [Overlay](ai_label_preview/g5_04.jpg) |
+| [g1_01.png](../ai_images/g1_01.png) | 2 | Xe buýt xanh bên trái, học sinh chỉ lộ một phần cạnh đuôi xa. | [Overlay](ai_label_preview/g1_01.jpg) |
+| [g1_02.png](../ai_images/g1_02.png) | 3 | Xe buýt trắng gần trường, học sinh áo vàng bị che ở đuôi xe. | [Overlay](ai_label_preview/g1_02.jpg) |
+| [g1_03.png](../ai_images/g1_03.png) | 6 | Xe buýt xanh dưới hàng cây, học sinh lộ phần lớn cơ thể. | [Overlay](ai_label_preview/g1_03.jpg) |
+| [g1_04.png](../ai_images/g1_04.png) | 3 | Xe buýt cam cuối chiều, học sinh đã lộ toàn thân gần mép xe. | [Overlay](ai_label_preview/g1_04.jpg) |
+| [g2_01.png](../ai_images/g2_01.png) | 9 | Hai người cầm ô trên vạch sang đường, sedan trắng ở tiền cảnh. | [Overlay](ai_label_preview/g2_01.jpg) |
+| [g2_02.png](../ai_images/g2_02.png) | 5 | Ba người mặc áo mưa, người áo hồng bị sedan đỏ che phần dưới. | [Overlay](ai_label_preview/g2_02.jpg) |
+| [g2_03.png](../ai_images/g2_03.png) | 9 | Người cầm ô gần khoảng mở của dải phân cách, hai người trên vỉa hè. | [Overlay](ai_label_preview/g2_03.jpg) |
+| [g2_04.png](../ai_images/g2_04.png) | 6 | Hai người mặc áo mưa tại Đà Nẵng, van trắng trong ô đỗ và xe buýt vàng ở xa. | [Overlay](ai_label_preview/g2_04.jpg) |
+| [g3_01.png](../ai_images/g3_01.png) | 5 | Đầu người ló trên nóc sedan bạc, hai người khác nhìn rõ. | [Overlay](ai_label_preview/g3_01.jpg) |
+| [g3_02.png](../ai_images/g3_02.png) | 6 | Người xuất hiện cạnh đầu xa của van trắng trong ngõ có cửa hàng. | [Overlay](ai_label_preview/g3_02.jpg) |
+| [g3_03.png](../ai_images/g3_03.png) | 5 | Xe tải và sedan ở hai bên đường cong, người qua đường hiện toàn thân. | [Overlay](ai_label_preview/g3_03.jpg) |
+| [g3_04.png](../ai_images/g3_04.png) | 7 | Bốn người ở các khoảng cách khác nhau, một người bị van màu kem che. | [Overlay](ai_label_preview/g3_04.jpg) |
+| [g4_01.png](../ai_images/g4_01.png) | 4 | Sương làm giảm tương phản của xe buýt và người ở xa. | [Overlay](ai_label_preview/g4_01.jpg) |
+| [g4_02.png](../ai_images/g4_02.png) | 5 | Nắng từ góc trái tạo bóng dài, hai người ở hai khoảng cách. | [Overlay](ai_label_preview/g4_02.jpg) |
+| [g4_03.png](../ai_images/g4_03.png) | 4 | Sương dày, hai người ven đường bên trái, xe khách nhỏ và hatchback tách biệt. | [Overlay](ai_label_preview/g4_03.jpg) |
+| [g4_04.png](../ai_images/g4_04.png) | 8 | Người qua vạch hiện dưới dạng bóng tối, cạnh xe buýt xanh và sedan trắng. | [Overlay](ai_label_preview/g4_04.jpg) |
+| [g5_01.png](../ai_images/g5_01.png) | 13 | Xe buýt xanh bên trái, nhiều ô tô và người lái xe máy. | [Overlay](ai_label_preview/g5_01.jpg) |
+| [g5_02.png](../ai_images/g5_02.png) | 18 | Hai người qua vạch, xe máy đợi đèn đỏ, van và xe buýt tách biệt. | [Overlay](ai_label_preview/g5_02.jpg) |
+| [g5_03.png](../ai_images/g5_03.png) | 13 | Ô tô trong ô đỗ che phần dưới của hai người trên vỉa hè. | [Overlay](ai_label_preview/g5_03.jpg) |
+| [g5_04.png](../ai_images/g5_04.png) | 16 | Hai người băng qua vạch lúc chạng vạng, xe máy chờ bên phải. | [Overlay](ai_label_preview/g5_04.jpg) |
 
 [Chi tiết lượt rà](ai_label_review.json) · [Kiểm tra cấu trúc](validation.json)
